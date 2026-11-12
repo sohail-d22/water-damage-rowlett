@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" role="img" aria-label="Diagram showing a Rowlett homeowner calling one number and being connected with an independent local water damage restoration professional">
+  <rect width="1000" height="420" fill="#f4f7fa"/>
+  <!-- homeowner -->
+  <g transform="translate(90,140)">
+    <circle cx="70" cy="70" r="66" fill="#eaf2f9" stroke="#1565a6" stroke-width="3"/>
+    <circle cx="70" cy="52" r="22" fill="#1565a6"/>
+    <path d="M34 108 a36 30 0 0 1 72 0Z" fill="#1565a6"/>
+    <text x="70" y="178" font-family="Arial, sans-serif" font-size="18" fill="#0b2a46" text-anchor="middle" font-weight="bold">Rowlett resident</text>
+  </g>
+  <!-- phone hub -->
+  <g transform="translate(420,120)">
+    <rect x="0" y="0" width="160" height="180" rx="18" fill="#e4572e"/>
+    <rect x="18" y="26" width="124" height="110" rx="8" fill="#fff"/>
+    <path d="M55 56 l16 0 l8 20 l-12 10 a40 40 0 0 0 20 20 l10 -12 l20 8 l0 16 a12 12 0 0 1 -12 12 A70 70 0 0 1 43 68 a12 12 0 0 1 12 -12Z" fill="#e4572e"/>
+    <text x="80" y="164" font-family="Arial, sans-serif" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">One call</text>
+  </g>
+  <!-- provider -->
+  <g transform="translate(760,140)">
+    <circle cx="70" cy="70" r="66" fill="#e9f5f0" stroke="#0f8a8a" stroke-width="3"/>
+    <rect x="46" y="54" width="48" height="40" rx="4" fill="#0f8a8a"/>
+    <rect x="58" y="40" width="24" height="18" rx="3" fill="#0f8a8a"/>
+    <text x="70" y="178" font-family="Arial, sans-serif" font-size="18" fill="#0b2a46" text-anchor="middle" font-weight="bold">Independent pro</text>
+  </g>
+  <!-- arrows -->
+  <g stroke="#1f7fc7" stroke-width="6" fill="none" marker-end="url(#ah)">
+    <line x1="238" y1="210" x2="400" y2="210"/>
+    <line x1="600" y1="210" x2="748" y2="210"/>
+  </g>
+  <defs>
+    <marker id="ah" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#1f7fc7"/></marker>
+  </defs>
+</svg>

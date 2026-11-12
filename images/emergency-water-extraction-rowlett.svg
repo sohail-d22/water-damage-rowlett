@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" role="img" aria-label="Technician using a truck-mounted extraction wand to remove standing water from a flooded floor">
+  <rect width="1000" height="640" fill="#f4f7fa"/>
+  <rect y="470" width="1000" height="170" fill="#e7eef4"/>
+  <!-- standing water -->
+  <path d="M60 500 C260 480 420 520 620 500 C780 484 880 516 960 500 L960 560 L60 560 Z" fill="#2a8fc9" opacity="0.7"/>
+  <path d="M120 520 q40 -10 80 0 M360 526 q40 -10 80 0 M640 518 q40 -10 80 0" stroke="#cfe8fa" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <!-- extractor machine -->
+  <rect x="690" y="300" width="220" height="200" rx="14" fill="#1565a6"/>
+  <rect x="690" y="300" width="220" height="54" rx="14" fill="#0b2a46"/>
+  <rect x="720" y="380" width="160" height="80" rx="8" fill="#dff0fb"/>
+  <circle cx="760" cy="420" r="18" fill="#0b2a46"/><circle cx="840" cy="420" r="18" fill="#0b2a46"/>
+  <circle cx="740" cy="500" r="26" fill="#2b2f36"/><circle cx="860" cy="500" r="26" fill="#2b2f36"/>
+  <!-- hose + wand -->
+  <path d="M690 360 C520 360 420 470 300 470 C240 470 210 500 180 520" stroke="#2b2f36" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <rect x="150" y="430" width="22" height="110" rx="8" fill="#0b2a46" transform="rotate(18 161 485)"/>
+  <rect x="120" y="520" width="90" height="16" rx="6" fill="#113a5e"/>
+  <!-- droplets being extracted -->
+  <path d="M250 440c-7 8-11 13-11 18a11 11 0 0 0 22 0c0-5-4-10-11-18Z" fill="#1f7fc7"/>
+  <path d="M320 470c-6 7-9 11-9 15a9 9 0 0 0 18 0c0-4-3-8-9-15Z" fill="#2a8fc9"/>
+</svg>

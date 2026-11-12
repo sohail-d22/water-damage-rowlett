@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" role="img" aria-label="Cutaway of a home's lower level and crawl space with standing water being pumped out and dried">
+  <rect width="1000" height="640" fill="#f4f7fa"/>
+  <!-- house above grade -->
+  <rect x="150" y="120" width="700" height="150" fill="#ffffff" stroke="#cdd8e0" stroke-width="3"/>
+  <path d="M130 125 L500 40 L870 125 Z" fill="#113a5e"/>
+  <!-- grade line -->
+  <rect x="0" y="270" width="1000" height="18" fill="#8a7a5a"/>
+  <!-- below-grade cavity -->
+  <rect x="150" y="288" width="700" height="250" fill="#2b3640"/>
+  <rect x="150" y="288" width="700" height="250" fill="none" stroke="#1a222a" stroke-width="3"/>
+  <!-- standing water in cavity -->
+  <path d="M160 430 C320 414 440 446 600 430 C720 418 800 444 840 432 L840 528 L160 528Z" fill="#2a8fc9" opacity="0.8"/>
+  <path d="M220 450 q50 -12 100 0 M480 456 q50 -12 100 0" stroke="#cfe8fa" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <!-- sump / pump -->
+  <rect x="690" y="400" width="90" height="120" rx="8" fill="#e4572e"/>
+  <rect x="690" y="400" width="90" height="30" rx="8" fill="#c6411d"/>
+  <!-- discharge hose up and out -->
+  <path d="M735 400 C735 330 760 320 860 320 L940 320" stroke="#2b2f36" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <!-- air mover drying -->
+  <path d="M250 470 l110 0 l-12 55 l-86 0 Z" fill="#1f7fc7"/>
+  <circle cx="305" cy="498" r="30" fill="#0b2a46"/><circle cx="305" cy="498" r="6" fill="#dff0fb"/>
+</svg>

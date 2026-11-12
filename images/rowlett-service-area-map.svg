@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="Stylized service-area map showing Rowlett beside Lake Ray Hubbard with neighboring Garland, Sachse, Wylie, Rockwall and Heath">
+  <rect width="1000" height="700" fill="#eef4f9"/>
+  <!-- lake ray hubbard -->
+  <path d="M470 120 C560 150 600 260 560 380 C530 480 560 600 470 640 C520 540 480 460 500 380 C440 300 420 200 470 120Z" fill="#2a8fc9" opacity="0.9"/>
+  <text x="520" y="400" font-family="Arial, sans-serif" font-size="20" fill="#0b2a46" font-weight="bold" transform="rotate(90 520 400)">Lake Ray Hubbard</text>
+  <!-- roads -->
+  <g stroke="#c7d3dc" stroke-width="10" fill="none" stroke-linecap="round">
+    <path d="M60 300 H940"/><path d="M300 60 V660"/><path d="M120 520 H900"/>
+  </g>
+  <!-- Rowlett (primary) -->
+  <g>
+    <circle cx="330" cy="320" r="24" fill="#e4572e"/>
+    <circle cx="330" cy="320" r="10" fill="#fff"/>
+    <text x="330" y="372" font-family="Arial, sans-serif" font-size="26" fill="#0b2a46" text-anchor="middle" font-weight="bold">Rowlett</text>
+    <text x="330" y="394" font-family="Arial, sans-serif" font-size="16" fill="#5b6b76" text-anchor="middle">75088 · 75089</text>
+  </g>
+  <!-- neighbors -->
+  <g font-family="Arial, sans-serif" font-size="18" fill="#113a5e" font-weight="bold" text-anchor="middle">
+    <circle cx="150" cy="210" r="12" fill="#1565a6"/><text x="150" y="190">Garland</text>
+    <circle cx="300" cy="120" r="12" fill="#1565a6"/><text x="300" y="100">Sachse</text>
+    <circle cx="200" cy="470" r="12" fill="#1565a6"/><text x="200" y="500">Sunnyvale</text>
+    <circle cx="430" cy="140" r="12" fill="#1565a6"/><text x="440" y="120">Wylie</text>
+    <circle cx="720" cy="300" r="12" fill="#1565a6"/><text x="720" y="280">Rockwall</text>
+    <circle cx="760" cy="470" r="12" fill="#1565a6"/><text x="760" y="500">Heath</text>
+  </g>
+  <!-- connector lines from Rowlett -->
+  <g stroke="#1f7fc7" stroke-width="2.5" stroke-dasharray="6 6" opacity="0.6">
+    <line x1="330" y1="320" x2="150" y2="210"/><line x1="330" y1="320" x2="300" y2="120"/>
+    <line x1="330" y1="320" x2="200" y2="470"/><line x1="330" y1="320" x2="430" y2="140"/>
+    <line x1="330" y1="320" x2="720" y2="300"/><line x1="330" y1="320" x2="760" y2="470"/>
+  </g>
+</svg>

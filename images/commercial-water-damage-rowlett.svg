@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" role="img" aria-label="A Rowlett commercial building with water damage being dried by multiple air movers to minimize business downtime">
+  <rect width="1000" height="640" fill="#eef4f9"/>
+  <rect y="500" width="1000" height="140" fill="#e2eaf1"/>
+  <!-- commercial building -->
+  <rect x="200" y="120" width="600" height="380" fill="#ffffff" stroke="#cdd8e0" stroke-width="3"/>
+  <rect x="200" y="120" width="600" height="60" fill="#113a5e"/>
+  <text x="500" y="160" font-family="Arial, sans-serif" font-size="26" fill="#fff" text-anchor="middle" font-weight="bold">ROWLETT BUSINESS</text>
+  <!-- windows grid -->
+  <g fill="#dff0fb" stroke="#1565a6" stroke-width="2">
+    <rect x="240" y="210" width="90" height="70"/><rect x="360" y="210" width="90" height="70"/><rect x="480" y="210" width="90" height="70"/><rect x="600" y="210" width="90" height="70"/>
+    <rect x="240" y="310" width="90" height="70"/><rect x="360" y="310" width="90" height="70"/><rect x="480" y="310" width="90" height="70"/><rect x="600" y="310" width="90" height="70"/>
+  </g>
+  <!-- entrance -->
+  <rect x="460" y="410" width="80" height="90" fill="#0b2a46"/>
+  <!-- wet floor sheen -->
+  <path d="M220 470 C360 456 520 486 700 470 C760 464 780 480 790 474 L790 500 L220 500Z" fill="#2a8fc9" opacity="0.5"/>
+  <!-- multiple air movers along front -->
+  <g>
+    <g transform="translate(300,452)"><path d="M0 0 l70 0 l-8 40 l-54 0 Z" fill="#e4572e"/><circle cx="35" cy="20" r="18" fill="#0b2a46"/></g>
+    <g transform="translate(610,452)"><path d="M0 0 l70 0 l-8 40 l-54 0 Z" fill="#e4572e"/><circle cx="35" cy="20" r="18" fill="#0b2a46"/></g>
+  </g>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Water droplet favicon">
+  <rect width="32" height="32" rx="7" fill="#0b2a46"/>
+  <path d="M16 6c-4.2 4.9-6.6 7.9-6.6 11.2A6.6 6.6 0 0 0 16 23.8a6.6 6.6 0 0 0 6.6-6.6C22.6 13.9 20.2 10.9 16 6Z" fill="#ffffff"/>
+  <path d="M12.6 17.4c0 2 1.5 3.5 3.4 3.5" fill="none" stroke="#1f7fc7" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

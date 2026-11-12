@@ -1,0 +1,33 @@
+IMAGE CREDITS & LICENSE
+=======================
+
+All graphics in /images/ are ORIGINAL vector illustrations created for this
+website. They are released under the Creative Commons Zero (CC0 1.0) public
+domain dedication — free to use, modify, and redistribute with no attribution
+required.
+
+They are generic, illustrative graphics. They do NOT depict the referral
+business, any specific provider, real employees, vehicles, offices, or actual
+customer projects. No stock photos or third-party copyrighted media are used.
+
+If you later add real, properly licensed photographs of an actual verified
+provider's work (recommended for stronger local trust signals), replace the
+corresponding SVG files and keep the descriptive alt text accurate to the new
+image.
+
+File / depiction:
+- logo.svg ...................... brand mark (water droplet + roofline)
+- favicon.svg .................. favicon
+- water-damage-restoration-rowlett-hero.svg ... home beside a lake with drying equipment
+- emergency-water-extraction-rowlett.svg ...... truck-mount extraction of standing water
+- structural-drying-rowlett.svg ............... air movers, dehumidifier, moisture meter
+- flood-storm-damage-rowlett.svg .............. storm and rising floodwater at a home
+- burst-pipe-water-damage-rowlett.svg ......... burst pipe inside a wall
+- sewage-backup-cleanup-rowlett.svg ........... category 3 water with biohazard sign
+- mold-remediation-rowlett.svg ................ mold on a wall + HEPA air scrubber
+- water-damage-repair-rowlett.svg ............. ceiling/drywall repair and repaint
+- appliance-leak-cleanup-rowlett.svg .......... washer / water heater leak
+- basement-crawl-space-water-rowlett.svg ...... below-grade water being pumped and dried
+- commercial-water-damage-rowlett.svg ......... commercial building drying
+- rowlett-service-area-map.svg ................ stylized service-area map
+- how-referral-works-rowlett.svg .............. resident -> one call -> independent pro

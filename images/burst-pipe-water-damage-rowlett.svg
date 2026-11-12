@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" role="img" aria-label="A burst water pipe inside a wall spraying water onto soaked drywall and flooring">
+  <rect width="1000" height="640" fill="#f4f7fa"/>
+  <!-- wall cutaway -->
+  <rect x="120" y="80" width="520" height="470" fill="#ffffff" stroke="#cdd8e0" stroke-width="3"/>
+  <rect x="120" y="80" width="40" height="470" fill="#e7eef4"/>
+  <rect x="600" y="80" width="40" height="470" fill="#e7eef4"/>
+  <!-- wet stain on drywall -->
+  <path d="M300 120 C360 160 340 260 300 330 C260 260 250 190 300 120Z" fill="#9fc0da" opacity="0.6"/>
+  <!-- pipe -->
+  <rect x="380" y="200" width="420" height="34" rx="6" fill="#9aa6ad"/>
+  <rect x="380" y="200" width="420" height="12" rx="6" fill="#c3ccd2"/>
+  <!-- burst point -->
+  <circle cx="470" cy="217" r="14" fill="#2b2f36"/>
+  <g stroke="#1f7fc7" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M470 230 C450 290 430 330 410 380"/>
+    <path d="M470 230 C470 300 470 350 470 400"/>
+    <path d="M470 230 C495 290 520 330 545 380"/>
+  </g>
+  <!-- droplets -->
+  <path d="M410 400c-7 8-11 13-11 18a11 11 0 0 0 22 0c0-5-4-10-11-18Z" fill="#1f7fc7"/>
+  <path d="M470 418c-7 8-11 13-11 18a11 11 0 0 0 22 0c0-5-4-10-11-18Z" fill="#2a8fc9"/>
+  <path d="M545 400c-7 8-11 13-11 18a11 11 0 0 0 22 0c0-5-4-10-11-18Z" fill="#1f7fc7"/>
+  <!-- pooling water on floor -->
+  <rect x="120" y="490" width="520" height="60" fill="#e7eef4"/>
+  <path d="M140 505 C260 492 360 520 460 505 C540 493 600 518 620 508 L620 545 L140 545Z" fill="#2a8fc9" opacity="0.75"/>
+</svg>

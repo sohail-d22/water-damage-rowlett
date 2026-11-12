@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" role="img" aria-label="Water-stained ceiling and drywall being repaired and repainted back to pre-loss condition">
+  <rect width="1000" height="640" fill="#f4f7fa"/>
+  <rect x="120" y="70" width="760" height="500" fill="#ffffff" stroke="#cdd8e0" stroke-width="3"/>
+  <!-- ceiling with water stain (left, damaged) -->
+  <rect x="140" y="90" width="340" height="150" fill="#eef3f6"/>
+  <path d="M200 100 C280 130 270 200 210 230 C170 190 160 140 200 100Z" fill="#c0a079" opacity="0.6"/>
+  <path d="M250 110 C300 135 300 190 260 215" fill="none" stroke="#a9895f" stroke-width="4" opacity="0.6"/>
+  <!-- repaired side (right, clean) -->
+  <rect x="520" y="90" width="340" height="150" fill="#ffffff" stroke="#e7eef4" stroke-width="2"/>
+  <!-- paint roller -->
+  <g>
+    <rect x="470" y="150" width="120" height="30" rx="8" fill="#1f7fc7"/>
+    <rect x="585" y="140" width="22" height="90" rx="6" fill="#0b2a46"/>
+    <rect x="600" y="220" width="16" height="120" rx="6" fill="#9aa6ad"/>
+  </g>
+  <!-- fresh paint stroke -->
+  <rect x="470" y="150" width="60" height="30" fill="#dff0fb" opacity="0.7"/>
+  <!-- new drywall sheet on floor -->
+  <rect x="180" y="440" width="300" height="110" rx="4" fill="#f0ece3" stroke="#d8cdba" stroke-width="2"/>
+  <line x1="180" y1="495" x2="480" y2="495" stroke="#d8cdba" stroke-width="2"/>
+  <!-- tools -->
+  <rect x="560" y="500" width="150" height="16" rx="6" fill="#e4572e"/>
+  <rect x="600" y="470" width="16" height="50" rx="4" fill="#0b2a46"/>
+</svg>
