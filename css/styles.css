@@ -267,3 +267,10 @@ th{background:var(--bg-soft);color:var(--navy);font-weight:700}
 
 /* Reduced motion */
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Footer social profile links */
+.footer-social{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
+.footer-social a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:0 0 44px;border-radius:9px;background:#fff;border:1px solid #dfe6ec;text-decoration:none}
+.footer-social a:hover{background:#eaf2f9;text-decoration:none}
+.footer-social a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.footer-social img{display:block;width:24px;height:24px;margin:0}
